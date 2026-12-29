@@ -106,7 +106,6 @@ blueprint:
               step: 1.0
               mode: slider
 mode: restart
-max_exceeded: silent
 
 trigger_variables:
   mqtt_enabled: "{{ integration_entities('mqtt') != [] }}"
